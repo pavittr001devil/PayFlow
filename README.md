@@ -377,11 +377,7 @@ PUT /api/v1/fraud/alerts/{id}/reject  → Confirmed fraud — keep frozen
 <!-- CONTACT -->
 ## Contact
 
-Abubakkar Siddhiq - [LinkedIn](https://linkedin.com/in/abubakkar-siddhiq)
-
-Project Link: [https://github.com/abubakkar-siddhiq/payment-system](https://github.com/abubakkar-siddhiq/payment-system)
-
-Build Journal: [medium blog](https://medium.com/@Abubakkar-Siddhiq/how-i-built-a-distributed-payment-system-from-scratch-and-what-it-taught-me-9086c00ebca4)
+Pavitra Saraswat - [LinkedIn](https://linkedin.com/in/pavitra-saraswat)
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
