@@ -6,23 +6,6 @@
 [![LinkedIn][linkedin-shield]][linkedin-url]
 
 <br />
-<div align="center">
-  <h3 align="center">💸💸💸</h3>
-  <h3 align="center">Payment System</h3>
-
-  <p align="center">
-    Production-grade P2P payment infrastructure with distributed fraud detection and event-driven architecture
-    <br />
-    <a href="https://github.com/abubakkar-siddhiq/payment-system"><strong>Explore the code »</strong></a>
-    <br />
-    <br />
-    <a href="https://medium.com/@Abubakkar-Siddhiq/how-i-built-a-distributed-payment-system-from-scratch-and-what-it-taught-me-9086c00ebca4">Read the Build Journal</a>
-    &middot;
-    <a href="https://github.com/abubakkar-siddhiq/payment-system/issues">Report Bug</a>
-    &middot;
-    <a href="https://github.com/abubakkar-siddhiq/payment-system/issues">Request Feature</a>
-  </p>
-</div>
 
 ---
 
@@ -247,8 +230,8 @@ Key capabilities:
 
 1. Clone the repository
    ```sh
-   git clone https://github.com/abubakkar-siddhiq/payment-system.git
-   cd payment-system
+   git clone https://github.com/pavittr001devil/payflow.git
+   cd payflow
    ```
 
 2. Start infrastructure
