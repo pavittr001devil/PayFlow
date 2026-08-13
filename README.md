@@ -397,26 +397,4 @@ Pavitra Saraswat - [LinkedIn](https://linkedin.com/in/pavitra-saraswat)
 
 ---
 
-<!-- MARKDOWN LINKS & IMAGES -->
-[forks-shield]: https://img.shields.io/github/forks/abubakkar-siddhiq/payment-system.svg?style=for-the-badge
-[forks-url]: https://github.com/abubakkar-siddhiq/payment-system/network/members
-[stars-shield]: https://img.shields.io/github/stars/abubakkar-siddhiq/payment-system.svg?style=for-the-badge
-[stars-url]: https://github.com/abubakkar-siddhiq/payment-system/stargazers
-[issues-shield]: https://img.shields.io/github/issues/abubakkar-siddhiq/payment-system.svg?style=for-the-badge
-[issues-url]: https://github.com/abubakkar-siddhiq/payment-system/issues
-[linkedin-shield]: https://img.shields.io/badge/-LinkedIn-black.svg?style=for-the-badge&logo=linkedin&colorB=555
-[linkedin-url]: https://linkedin.com/in/abubakkar-siddhiq
-[Java-shield]: https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white
-[Java-url]: https://java.com
-[Spring-shield]: https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white
-[Spring-url]: https://spring.io/projects/spring-boot
-[Kafka-shield]: https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apache-kafka&logoColor=white
-[Kafka-url]: https://kafka.apache.org
-[Redis-shield]: https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white
-[Redis-url]: https://redis.io
-[Postgres-shield]: https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white
-[Postgres-url]: https://postgresql.org
-[Docker-shield]: https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white
-[Docker-url]: https://docker.com
-[Grafana-shield]: https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white
-[Grafana-url]: https://grafana.com
+
